@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cost-optimised diet</title>
+<style>
+  :root {
+    --bg: #fbfbfd; --fg: #1b1b1f; --muted: #6b6b76; --line: #e3e3ea;
+    --ok: #2f7d4f; --low: #b3541e; --high: #b02a2a; --accent: #3d5afe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161a; --fg: #e8e8ee; --muted: #9a9aa8; --line: #2a2d35;
+             --ok: #5ec27f; --low: #e08a4b; --high: #ef6b6b; --accent: #8b9dff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2rem 1.25rem 4rem; background: var(--bg); color: var(--fg);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .25rem; }
+  h3 { font-size: .95rem; margin: 1.5rem 0 .4rem; color: var(--muted);
+        text-transform: uppercase; letter-spacing: .06em; }
+  nav { margin: 1rem 0 0; display: flex; gap: .5rem; flex-wrap: wrap; }
+  nav a, .tag { font-size: .85rem; padding: .2rem .6rem; border: 1px solid var(--line);
+                border-radius: 999px; text-decoration: none; color: var(--fg); }
+  .meta, .hint { color: var(--muted); font-size: .85rem; margin: .25rem 0; }
+  .tag { border-color: var(--accent); color: var(--accent); font-size: .75rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: .6rem; margin: 1rem 0; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: .7rem .8rem; }
+  .card b { display: block; font-size: 1.15rem; }
+  .card span { color: var(--muted); font-size: .8rem; }
+  table { width: 100%; border-collapse: collapse; margin: .35rem 0 0; font-variant-numeric: tabular-nums; }
+  th { text-align: left; font-weight: 600; font-size: .78rem; color: var(--muted);
+        text-transform: uppercase; letter-spacing: .05em; border-bottom: 1px solid var(--line);
+        padding: .35rem .4rem; }
+  td { padding: .35rem .4rem; border-bottom: 1px solid var(--line); }
+  tfoot td { font-weight: 600; border-bottom: 0; }
+  .num { text-align: right; white-space: nowrap; }
+  .unit { color: var(--muted); font-size: .8rem; }
+  .target { color: var(--muted); }
+  .status { text-transform: uppercase; font-size: .7rem; letter-spacing: .05em; }
+  .status.ok { color: var(--ok); } .status.low { color: var(--low); }
+  .status.high { color: var(--high); }
+  .bar { display: block; width: 90px; height: 7px; border-radius: 99px;
+          background: var(--line); overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  .bar.ok i { background: var(--ok); } .bar.low i { background: var(--low); }
+  .bar.high i { background: var(--high); }
+  .warn { color: var(--high); font-weight: 600; }
+  details { margin-top: 1rem; } summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .8rem; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line);
+            padding-top: 1rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cost-optimised diet</h1>
+  <p class="meta">Generated 2026-12-02 &middot; 104 foods in the table &middot; currency CAD</p>
+  <nav><a href='#p0'>male-30-gluten-free</a></nav>
+  
+    <section id="p0">
+      <h2>male-30-gluten-free <span class='tag'>gluten-free</span></h2>
+      <p class="meta">region=toronto-on, currency=CAD, cost x1.12, bundled-price inflation x1.1 &middot; time $15.00/h, energy $0.16/kWh</p>
+      
+      <div class="cards">
+        <div class="card"><b>$4.76</b><span>sticker per day</span></div>
+        <div class="card"><b>$7.16</b><span>effective per day</span></div>
+        <div class="card"><b>$142.91</b><span>per 30 days</span></div>
+        <div class="card"><b>$1,738.72</b><span>per year</span></div>
+        <div class="card"><b>12</b><span>foods</span></div>
+        <div class="card"><b>27/27</b><span>targets met</span></div>
+      </div>
+      <h3>What to buy and eat, per day</h3>
+      <table>
+        <thead><tr><th>food</th><th class="num">edible g</th><th class="num">buy g</th>
+        <th class="num">cost</th><th class="num">energy</th><th class="num">time</th>
+        <th class="num">effective</th><th class="num">share</th><th class="num">min</th><th></th></tr></thead>
+        <tbody><tr><td class='name'>lentils-dry</td><td class='num'>297</td><td class='num'>297</td><td class='num'>$1.31</td><td class='num'>$0.02</td><td class='num'>$2.00</td><td class='num'>$3.33</td><td class='num'>28%</td><td class='num'>8</td><td><span class='bar'><i style='width:28%'></i></span></td></tr>
+<tr><td class='name'>mackerel-canned</td><td class='num'>86</td><td class='num'>86</td><td class='num'>$0.93</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.93</td><td class='num'>20%</td><td class='num'>0</td><td><span class='bar'><i style='width:20%'></i></span></td></tr>
+<tr><td class='name'>almond-milk</td><td class='num'>260</td><td class='num'>260</td><td class='num'>$0.65</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.65</td><td class='num'>14%</td><td class='num'>0</td><td><span class='bar'><i style='width:14%'></i></span></td></tr>
+<tr><td class='name'>soy-milk</td><td class='num'>185</td><td class='num'>185</td><td class='num'>$0.46</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.46</td><td class='num'>10%</td><td class='num'>0</td><td><span class='bar'><i style='width:10%'></i></span></td></tr>
+<tr><td class='name'>soybeans-dry</td><td class='num'>38</td><td class='num'>38</td><td class='num'>$0.19</td><td class='num'>$0.00</td><td class='num'>$0.25</td><td class='num'>$0.45</td><td class='num'>4%</td><td class='num'>1</td><td><span class='bar'><i style='width:4%'></i></span></td></tr>
+<tr><td class='name'>apple-juice</td><td class='num'>200</td><td class='num'>200</td><td class='num'>$0.40</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.40</td><td class='num'>8%</td><td class='num'>0</td><td><span class='bar'><i style='width:8%'></i></span></td></tr>
+<tr><td class='name'>margarine</td><td class='num'>54</td><td class='num'>54</td><td class='num'>$0.38</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.38</td><td class='num'>8%</td><td class='num'>0</td><td><span class='bar'><i style='width:8%'></i></span></td></tr>
+<tr><td class='name'>kale-raw</td><td class='num'>25</td><td class='num'>25</td><td class='num'>$0.22</td><td class='num'>$0.00</td><td class='num'>$0.05</td><td class='num'>$0.27</td><td class='num'>5%</td><td class='num'>0</td><td><span class='bar'><i style='width:5%'></i></span></td></tr>
+<tr><td class='name'>carrots</td><td class='num'>25</td><td class='num'>25</td><td class='num'>$0.07</td><td class='num'>$0.00</td><td class='num'>$0.07</td><td class='num'>$0.14</td><td class='num'>1%</td><td class='num'>0</td><td><span class='bar'><i style='width:1%'></i></span></td></tr>
+<tr><td class='name'>peanut-butter</td><td class='num'>15</td><td class='num'>15</td><td class='num'>$0.10</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.10</td><td class='num'>2%</td><td class='num'>0</td><td><span class='bar'><i style='width:2%'></i></span></td></tr>
+<tr><td class='name'>sunflower-oil</td><td class='num'>12</td><td class='num'>12</td><td class='num'>$0.04</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.04</td><td class='num'>1%</td><td class='num'>0</td><td><span class='bar'><i style='width:1%'></i></span></td></tr>
+<tr><td class='name'>sugar-white</td><td class='num'>10</td><td class='num'>10</td><td class='num'>$0.01</td><td class='num'>$0.00</td><td class='num'>$0.00</td><td class='num'>$0.01</td><td class='num'>0%</td><td class='num'>0</td><td><span class='bar'><i style='width:0%'></i></span></td></tr></tbody>
+        <tfoot><tr><td>TOTAL</td><td class="num">1,207</td>
+        <td class="num">1,207</td>
+        <td class="num">$4.76</td>
+        <td class="num">$0.02</td>
+        <td class="num">$2.38</td>
+        <td class="num">$7.16</td>
+        <td class="num">10</td>
+        <td></td><td></td></tr></tfoot>
+      </table>
+      <p class="hint">"buy g" includes refuse (peel, core, bone), so it is what you actually pay for.</p>
+      <h3>Nutrients against targets</h3>
+      <table>
+        <thead><tr><th>nutrient</th><th class="num">intake</th><th class="num">target</th><th></th><th>status</th></tr></thead>
+        <tbody><tr><td class='name'>Energy</td><td class='num'>2,200.0 <span class='unit'>kcal</span></td><td class='num target'>2200-3000 kcal</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Protein</td><td class='num'>118.1 <span class='unit'>g</span></td><td class='num target'>&gt;= 56 g</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Total fat</td><td class='num'>85.0 <span class='unit'>g</span></td><td class='num target'>50-85 g</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Carbohydrate</td><td class='num'>252.3 <span class='unit'>g</span></td><td class='num target'>&gt;= 130 g</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Fibre</td><td class='num'>39.0 <span class='unit'>g</span></td><td class='num target'>&gt;= 38 g</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Saturated fat</td><td class='num'>14.3 <span class='unit'>g</span></td><td class='num target'>&lt;= 22 g</td><td><span class='bar ok'><i style='width:35%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Total sugars</td><td class='num'>50.0 <span class='unit'>g</span></td><td class='num target'>&lt;= 50 g</td><td><span class='bar ok'><i style='width:0%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Sodium</td><td class='num'>821.9 <span class='unit'>mg</span></td><td class='num target'>&lt;= 2300 mg</td><td><span class='bar ok'><i style='width:64%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Cholesterol</td><td class='num'>51.8 <span class='unit'>mg</span></td><td class='num target'>&lt;= 300 mg</td><td><span class='bar ok'><i style='width:83%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Calcium</td><td class='num'>1,000.0 <span class='unit'>mg</span></td><td class='num target'>&gt;= 1000 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Iron</td><td class='num'>29.0 <span class='unit'>mg</span></td><td class='num target'>&gt;= 8 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Potassium</td><td class='num'>4,690.5 <span class='unit'>mg</span></td><td class='num target'>&gt;= 3400 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Magnesium</td><td class='num'>400.0 <span class='unit'>mg</span></td><td class='num target'>&gt;= 400 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Zinc</td><td class='num'>13.4 <span class='unit'>mg</span></td><td class='num target'>&gt;= 11 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Phosphorus</td><td class='num'>1,480.8 <span class='unit'>mg</span></td><td class='num target'>&gt;= 700 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Selenium</td><td class='num'>75.9 <span class='unit'>ug</span></td><td class='num target'>&gt;= 55 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin A (RAE)</td><td class='num'>900.0 <span class='unit'>ug</span></td><td class='num target'>&gt;= 900 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin C</td><td class='num'>124.1 <span class='unit'>mg</span></td><td class='num target'>&gt;= 90 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin D</td><td class='num'>15.0 <span class='unit'>ug</span></td><td class='num target'>&gt;= 15 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin E</td><td class='num'>34.9 <span class='unit'>mg</span></td><td class='num target'>&gt;= 15 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin K</td><td class='num'>273.2 <span class='unit'>ug</span></td><td class='num target'>&gt;= 90 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Thiamin</td><td class='num'>3.2 <span class='unit'>mg</span></td><td class='num target'>&gt;= 1.2 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Riboflavin</td><td class='num'>1.7 <span class='unit'>mg</span></td><td class='num target'>&gt;= 1.3 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Niacin</td><td class='num'>17.2 <span class='unit'>mg</span></td><td class='num target'>&gt;= 16 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin B6</td><td class='num'>2.4 <span class='unit'>mg</span></td><td class='num target'>&gt;= 1.7 mg</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Folate (DFE)</td><td class='num'>1,636.7 <span class='unit'>ug</span></td><td class='num target'>&gt;= 400 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr>
+<tr><td class='name'>Vitamin B12</td><td class='num'>8.5 <span class='unit'>ug</span></td><td class='num target'>&gt;= 2.4 ug</td><td><span class='bar ok'><i style='width:100%'></i></span></td><td class='status ok'>ok</td></tr></tbody>
+      </table>
+      
+    </section>
+  <footer>
+    <p>Raw data: <a href='diet.csv'>diet.csv</a> <a href='nutrients.csv'>nutrients.csv</a> <a href='foods.csv'>foods.csv</a></p>
+    <p>Costs are per edible gram: price per kg of food as purchased divided by the edible
+    fraction, so refuse is paid for but never eaten. Prices and nutrient values are
+    documented assumptions, not measurements &mdash; see <span class="mono">diet/README.md</span>.</p>
+  </footer>
+</main>
+</body>
+</html>
